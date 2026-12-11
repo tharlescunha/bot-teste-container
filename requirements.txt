@@ -1,0 +1,1 @@
+# sem dependencias: o Maestro entra na imagem pelo worker
